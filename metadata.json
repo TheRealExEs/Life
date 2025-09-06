@@ -1,0 +1,5 @@
+{
+  "name": "LIFE",
+  "description": "A gamified life-coaching application where an AI GameMaster turns your daily tasks into quests, helping you level up in LIFE by managing points, streaks, and skills.",
+  "requestFramePermissions": []
+}
